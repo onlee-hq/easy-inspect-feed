@@ -1,0 +1,258 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>EasyInspect — Privacy Policy</title>
+    <meta
+      name="description"
+      content="EasyInspect collects nothing about you. No account, no analytics, no server."
+    />
+    <style>
+      :root {
+        --accent: #9184d9;
+        --ink: #1b1a21;
+        --muted: #5c5a68;
+        --line: #e4e2ec;
+        --bg: #ffffff;
+      }
+      @media (prefers-color-scheme: dark) {
+        :root {
+          --ink: #e9e7f0;
+          --muted: #a7a3b5;
+          --line: #322e3f;
+          --bg: #16151b;
+        }
+      }
+      * {
+        box-sizing: border-box;
+      }
+      body {
+        margin: 0;
+        background: var(--bg);
+        color: var(--ink);
+        font:
+          16px/1.65 -apple-system,
+          BlinkMacSystemFont,
+          'Segoe UI',
+          Inter,
+          system-ui,
+          sans-serif;
+        -webkit-font-smoothing: antialiased;
+      }
+      main {
+        max-width: 720px;
+        margin: 0 auto;
+        padding: 56px 24px 96px;
+      }
+      .mark {
+        width: 40px;
+        height: 40px;
+        border-radius: 10px;
+        background: var(--accent);
+        display: grid;
+        place-items: center;
+        margin-bottom: 22px;
+      }
+      .mark svg {
+        width: 22px;
+        height: 22px;
+        display: block;
+      }
+      h1 {
+        font-size: 30px;
+        line-height: 1.2;
+        margin: 0 0 6px;
+        letter-spacing: -0.015em;
+      }
+      .date {
+        color: var(--muted);
+        font-size: 14px;
+        margin: 0 0 32px;
+      }
+      h2 {
+        font-size: 19px;
+        margin: 38px 0 10px;
+        letter-spacing: -0.01em;
+      }
+      p,
+      li {
+        color: var(--ink);
+      }
+      .lede {
+        font-size: 17px;
+        background: color-mix(in srgb, var(--accent) 12%, transparent);
+        border-left: 3px solid var(--accent);
+        padding: 14px 18px;
+        border-radius: 0 8px 8px 0;
+        margin: 0 0 8px;
+      }
+      table {
+        border-collapse: collapse;
+        width: 100%;
+        margin: 14px 0;
+        font-size: 15px;
+      }
+      th,
+      td {
+        text-align: left;
+        padding: 9px 12px;
+        border-bottom: 1px solid var(--line);
+        vertical-align: top;
+      }
+      th {
+        color: var(--muted);
+        font-weight: 600;
+      }
+      code {
+        font-family: ui-monospace, 'JetBrains Mono', Menlo, Consolas, monospace;
+        font-size: 0.9em;
+        background: color-mix(in srgb, var(--accent) 14%, transparent);
+        padding: 1px 5px;
+        border-radius: 4px;
+      }
+      a {
+        color: var(--accent);
+      }
+      footer {
+        margin-top: 48px;
+        padding-top: 20px;
+        border-top: 1px solid var(--line);
+        color: var(--muted);
+        font-size: 14px;
+      }
+    </style>
+  </head>
+  <body>
+    <main>
+      <div class="mark" aria-hidden="true">
+        <svg viewBox="0 0 96 96" xmlns="http://www.w3.org/2000/svg">
+          <path d="M30.5 19.8 75.3 46.7l-19.4 5.2-5.2 19.4-20.2-51.5Z" fill="#fff" />
+        </svg>
+      </div>
+
+      <h1>EasyInspect — Privacy Policy</h1>
+      <p class="date">Last updated 11 December 2026 · applies to v0.0.68 and later</p>
+
+      <p class="lede">
+        <strong>EasyInspect does not collect anything about you.</strong> There is no account, no
+        analytics, and no server that receives your data.
+      </p>
+
+      <h2>What EasyInspect is</h2>
+      <p>
+        EasyInspect is a browser extension for web developers. When you open it on a page, it shows
+        you how the elements on that page are built — their styles, structure, fonts and colours —
+        and lets you copy that as code.
+      </p>
+
+      <h2>What it reads</h2>
+      <p>
+        When you open EasyInspect on a tab, it reads the content of that page: the elements, their
+        styles, their fonts and their colours. That is what an inspector does, and it is the only
+        way the extension can show you anything.
+      </p>
+      <ul>
+        <li>
+          It reads a page <strong>only while you have it open on that tab</strong>. It is not
+          present on pages you have not opened it on, and it requests no site access when you
+          install it.
+        </li>
+        <li>Everything it reads is processed <strong>in your browser</strong>.</li>
+        <li>
+          <strong>None of it is transmitted anywhere.</strong> There is no server to send it to.
+        </li>
+      </ul>
+
+      <h2>What it stores</h2>
+      <p>Locally in your browser only, using the browser's own extension storage:</p>
+      <table>
+        <tr>
+          <th>What</th>
+          <th>Why</th>
+        </tr>
+        <tr>
+          <td><code>sessions</code>, <code>lastSession</code></td>
+          <td>
+            Which tool was open, which side the dock was on, and which element you had selected, per
+            site — so reopening resumes where you were
+          </td>
+        </tr>
+        <tr>
+          <td><code>autoUpdate</code></td>
+          <td>Whether you asked for updates to install automatically</td>
+        </tr>
+        <tr>
+          <td><code>updateState</code></td>
+          <td>When the last update check ran, when the next is due, and recent results</td>
+        </tr>
+      </table>
+      <p>
+        This never leaves your machine. Uninstalling the extension removes it. No cookies are set,
+        and no browsing history is recorded.
+      </p>
+
+      <h2>What it sends</h2>
+      <p>EasyInspect makes two kinds of network request, and neither carries anything about you.</p>
+      <p>
+        <strong>1. A daily check for its own updates.</strong> Once a day it fetches one small
+        static file that states the latest published version. The request carries no identifier, no
+        page address and nothing about you — it is an ordinary request for a public file, the same
+        one every installation fetches. The file is read as data and validated; it is never
+        executed.
+      </p>
+      <p>
+        <strong>2. Stylesheets of the page you are inspecting, if you ask.</strong> When a page
+        loads its CSS from another origin, the browser does not let the page read that stylesheet's
+        contents, so those rules cannot be shown. If you ask to see them, EasyInspect requests
+        permission for that site and fetches the stylesheet directly — the same file your browser
+        already loaded to render the page. It is fetched without your cookies or credentials, shown
+        to you as text, and never executed or stored. You can decline, and everything else keeps
+        working.
+      </p>
+      <p>
+        There is no analytics, no telemetry, no crash reporting and no advertising. Nothing in the
+        extension contacts any other service.
+      </p>
+
+      <h2>What it does not do</h2>
+      <ul>
+        <li>It does not collect, store or transmit personal information.</li>
+        <li>It does not read passwords, cookies, form data or authentication tokens.</li>
+        <li>It does not record the pages you visit or build any profile of your browsing.</li>
+        <li>It does not sell or share data with anyone, because it holds none.</li>
+        <li>It does not run code downloaded from the internet.</li>
+      </ul>
+
+      <h2>Permissions</h2>
+      <p>
+        The extension asks for the narrowest permissions that let it work: access to the current tab
+        only when you open it, the ability to inject its interface into that tab, local storage for
+        your settings, clipboard access for copying, downloads for saving a screenshot you captured,
+        and a daily alarm for its update check. Access to a site's own files is
+        <strong>optional</strong> and requested only at the moment you ask to see a cross-origin
+        stylesheet.
+      </p>
+
+      <h2>Children</h2>
+      <p>
+        EasyInspect is a developer tool and is not directed at children. It collects no data from
+        anyone.
+      </p>
+
+      <h2>Changes</h2>
+      <p>
+        If this policy changes, the updated version will be published at this address and the date
+        above will change.
+      </p>
+
+      <h2>Contact</h2>
+      <p>
+        <!-- OWNER: replace with a reachable address before submitting to any store. -->
+        Questions about this policy: <em>contact address to be added by the owner</em>.
+      </p>
+
+      <footer>EasyInspect · an extension that reads pages and tells nobody.</footer>
+    </main>
+  </body>
+</html>
